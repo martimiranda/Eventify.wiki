@@ -1,7 +1,7 @@
 Welcome to the Eventify wiki!
 
 
-Para una aplicación como PartyPlanner, que se centra en eventos y fiestas, sería apropiado utilizar una paleta de colores vibrantes y festivos que transmitan energía y diversión. Aquí tienes una sugerencia de paleta de colores:
+Para una aplicación como Eventify, que se centra en eventos y fiestas, sería apropiado utilizar una paleta de colores vibrantes y festivos que transmitan energía y diversión. Aquí tienes una sugerencia de paleta de colores:
 
 1. Amarillo brillante: Representa la alegría y la felicidad, y puede ser un color destacado para resaltar características importantes en la aplicación.
 
